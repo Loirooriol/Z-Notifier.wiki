@@ -1,6 +1,6 @@
 You can use Z-Notifier on Firefox 57+ (also known as Firefox Quantum), but you will need to do some tweaks first.
 
-1. Install [Firefox Developer Edition](https://www.mozilla.org/ca/firefox/channel/desktop/#developer) (or [Nightly](https://www.mozilla.org/firefox/channel/desktop/#nightly), less recommended).
+1. Install [Firefox Developer Edition](https://www.mozilla.org/firefox/channel/desktop/#developer) (or [Nightly](https://www.mozilla.org/firefox/channel/desktop/#nightly), less recommended).
 
     This is necessary because normal Firefox does not allow you to change some preferences.
 
