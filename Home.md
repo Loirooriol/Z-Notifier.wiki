@@ -1,1 +1,3 @@
-Welcome to the Z-Notifier wiki!
+Guides:
+
+ - [Installation guide](https://github.com/Loirooriol/Z-Notifier/wiki/Installation-guide)
